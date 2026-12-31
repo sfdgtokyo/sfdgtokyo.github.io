@@ -1,9 +1,10 @@
 var gulp        = require('gulp');
 var browserSync = require('browser-sync');
 var sass        = require('gulp-sass')(require('sass'));
-var prefix      = require('gulp-autoprefixer');
+var postcss      = require('gulp-postcss');
+var autoprefixer = require('autoprefixer');
 var cp          = require('child_process');
-var cssnano 		= require('gulp-cssnano');
+var cssnano      = require('cssnano');
 
 var bundle   = process.platform === 'win32' ? 'bundle.bat' : 'bundle';
 var messages = {
@@ -19,8 +20,7 @@ gulp.task('sass', function() {
         includePaths: ['scss'],
         onError: browserSync.notify
     }))
-    .pipe(prefix(['last 3 versions'], { cascade: true }))
-    .pipe(cssnano())
+    .pipe(postcss([autoprefixer(), cssnano()]))
     .pipe(gulp.dest('_site/assets/css'))
     .pipe(browserSync.reload({stream:true}))
     .pipe(gulp.dest('assets/css'));
