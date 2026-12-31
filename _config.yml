@@ -24,9 +24,9 @@ navigation:
  - title: Advent Calendar
    url: /adventcalendar
  - title: Events
-   url: https://trailblazercommunitygroups.com/tokyo-jp-developers-group/
+   url: https://trailblazercommunitygroups.com/salesforce-developer-group-tokyo-japan/
  - title: Community
-   url: https://success.salesforce.com/_ui/core/chatter/groups/GroupProfilePage?g=0F9300000001oWJ
+   url: https://trailhead.salesforce.com/trailblazer-community/groups/0F9300000001oWJ
  - title: Slack
    url: https://join.slack.com/t/tokyosalesforcedg/shared_invite/zt-1f28hv5cj-uOWNBBrrkMrfMnAC~d2BTw
  - title: About
@@ -39,7 +39,7 @@ social:
    name: Salesforce Developer Group Tokyo
    links:
      - https://github.com/sfdgtokyo
-     - https://twitter.com/SfdgTokyo
+     - https://x.com/SfdgTokyo
      - https://www.facebook.com/SfdgTokyo
 
 twitter:

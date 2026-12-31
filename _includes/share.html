@@ -1,24 +1,18 @@
+{% capture share_url %}{{ site.url }}{{ page.url }}{% endcapture %}
 <div class="share">
   <ul>
-  <li><a href="https://twitter.com/intent/tweet?text={{ page.title }}&amp;url={{ site.url }}{{ page.url }}&amp;via={{ site.twitter.username }}&amp;related={{ site.twitter.username }}&amp;hashtags={{ site.twitter.hashtag }}"
-  onclick="window.open(this.href, 'SNS', 'width=500, height=500, menubar=no, toolbar=no, scrollbars=yes'); return false;" class="share-tw">
-    <i class="fa fa-twitter"></i>
-    <span>Twitter</span> でシェア
+  <li><a href="https://x.com/intent/tweet?text={{ page.title | url_encode }}&amp;url={{ share_url | url_encode }}&amp;via={{ site.twitter.username }}&amp;related={{ site.twitter.username }}&amp;hashtags={{ site.twitter.hashtag }}"
+  onclick="window.open(this.href, 'SNS', 'width=500, height=500, menubar=no, toolbar=no, scrollbars=yes'); return false;" class="share-x" aria-label="X でシェア">
+    X<span class="share-suffix"> でシェア</span>
   </a></li>
-  <li><a href="http://www.facebook.com/share.php?u={{ site.url }}{{ page.url }}"
-  onclick="window.open(this.href, 'SNS', 'width=500, height=500, menubar=no, toolbar=no, scrollbars=yes'); return false;" class="share-fb">
-    <i class="fa fa-facebook"></i>
-    <span>Facebook</span> でシェア
+  <li><a href="https://www.facebook.com/sharer/sharer.php?u={{ share_url | url_encode }}"
+  onclick="window.open(this.href, 'SNS', 'width=500, height=500, menubar=no, toolbar=no, scrollbars=yes'); return false;" class="share-fb" aria-label="Facebook でシェア">
+    Facebook<span class="share-suffix"> でシェア</span>
   </a></li>
-  <li><a href="http://getpocket.com/edit?url={{ site.url }}{{ page.url }}"
-  onclick="window.open(this.href, 'SNS', 'width=500, height=500, menubar=no, toolbar=no, scrollbars=yes'); return false;" class="share-po">
-    <i class="fa fa-pocket"></i>
-    <span>Pocket</span> でシェア
-  </a></li>
-  <li><a href="http://b.hatena.ne.jp/bookmarklet?url={{ site.url }}{{ page.url }}"
-  onclick="window.open(this.href, 'SNS', 'width=500, height=500, menubar=no, toolbar=no, scrollbars=yes'); return false;" class="share-hb">
+  <li><a href="https://b.hatena.ne.jp/entry/panel/?url={{ share_url | url_encode }}"
+  onclick="window.open(this.href, 'SNS', 'width=500, height=500, menubar=no, toolbar=no, scrollbars=yes'); return false;" class="share-hb" aria-label="hatena でシェア">
     <i class="hatenaB"></i>
-    <span>hatena</span> でシェア
+    hatena<span class="share-suffix"> でシェア</span>
   </a></li>
   </ul>
 </div>

@@ -10,7 +10,7 @@
   }
   li {
   	float: left;
-  	width: 25%;
+  	width: 33.3333%;
 
     a {
     	display: block;
@@ -30,14 +30,11 @@
   	clear: both;
   }
 }
-.share-tw {
-	background-color: #55acee;
+.share-x {
+	background-color: #000000;
 }
 .share-fb {
 	background-color: #3b5998;
-}
-.share-po {
-	background-color: #ef3f56;
 }
 .share-hb {
 	background-color: #2c6ebd;
@@ -49,9 +46,8 @@
 
 @media (max-width: 599px) {
   .share {
-		span {
-	  	display: inline-block;
-	  	text-indent: -9999px;
+		.share-suffix {
+	  	display: none;
 	  }
 		li a {
 	  	padding: 8px 10px;
