@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Advent Calenar
+title: Advent Calendar
 ---
 
 <div class="post">

@@ -10,6 +10,7 @@ html {
 }
 
 body {
+	overflow-wrap: break-word;
 	font-family: $serif;
 	line-height: 1.75;
 	font-size: 112.5%; // 18px base font size
